@@ -1,0 +1,4 @@
+###Get
+@baseurl = https://localhost:7039
+GET
+{{baseurl}}/Products/Index
